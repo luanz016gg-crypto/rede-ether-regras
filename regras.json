@@ -1,0 +1,326 @@
+{
+ "G-01": {
+  "texto": "Trate todos com respeito. São proibidos ofensas, humilhação, perseguição e assédio.",
+  "link": "#g-01",
+  "tipo": "mute",
+  "tempo": "12h",
+  "reincidencia": "3d"
+ },
+ "G-02": {
+  "texto": "Tolerância zero para racismo, homofobia, transfobia, xenofobia, capacitismo, machismo e intolerância religiosa.",
+  "link": "#g-02",
+  "tipo": "ban",
+  "tempo": "perm",
+  "reincidencia": "perm"
+ },
+ "G-03": {
+  "texto": "É proibido ameaçar, incitar violência ou expor dados pessoais de qualquer pessoa (doxxing).",
+  "link": "#g-03",
+  "tipo": "ban",
+  "tempo": "perm",
+  "reincidencia": "perm"
+ },
+ "G-04": {
+  "texto": "É proibido conteúdo sexual, gore, apologia a crimes, drogas ou automutilação. Qualquer sexualização de menores gera blacklist imediata e denúncia às autoridades.",
+  "link": "#g-04",
+  "tipo": "ban",
+  "tempo": "perm",
+  "reincidencia": "perm"
+ },
+ "G-05": {
+  "texto": "Não se passe por membro da equipe, parceiro ou outro jogador.",
+  "link": "#g-05",
+  "tipo": "ban",
+  "tempo": "7d",
+  "reincidencia": "30d"
+ },
+ "G-06": {
+  "texto": "Sem spam, flood, excesso de maiúsculas, menções em massa ou mensagens repetidas.",
+  "link": "#g-06",
+  "tipo": "mute",
+  "tempo": "1h",
+  "reincidencia": "12h"
+ },
+ "G-07": {
+  "texto": "Divulgação de servidores, lojas e links só com autorização.",
+  "link": "#g-07",
+  "tipo": "mute",
+  "tempo": "24h",
+  "reincidencia": "7d"
+ },
+ "G-08": {
+  "texto": "Sem gritos, ruídos propositais ou gravação de conversas sem consentimento.",
+  "link": "#g-08",
+  "tipo": "mute",
+  "tempo": "1h",
+  "reincidencia": "24h"
+ },
+ "G-09": {
+  "texto": "Use cada canal para o seu assunto.",
+  "link": "#g-09",
+  "tipo": "warn",
+  "tempo": "-",
+  "reincidencia": "-"
+ },
+ "G-10": {
+  "texto": "Proibidos hacks, x-ray, autoclick, macros que joguem por você e clientes com vantagem.",
+  "link": "#g-10",
+  "tipo": "ban",
+  "tempo": "30d",
+  "reincidencia": "perm"
+ },
+ "G-11": {
+  "texto": "Bugs e duplicações devem ser reportados por ticket. Usar ou ensinar é infração.",
+  "link": "#g-11",
+  "tipo": "ban",
+  "tempo": "15d",
+  "reincidencia": "perm"
+ },
+ "G-12": {
+  "texto": "Proibido roubar, destruir construções alheias ou matar fora das áreas e modos que permitam.",
+  "link": "#g-12",
+  "tipo": "ban",
+  "tempo": "7d",
+  "reincidencia": "30d"
+ },
+ "G-13": {
+  "texto": "Sem lag machines, bots, ataques ou tentativa de invadir sistemas.",
+  "link": "#g-13",
+  "tipo": "ban",
+  "tempo": "perm",
+  "reincidencia": "perm"
+ },
+ "G-14": {
+  "texto": "Proibido vender, trocar ou emprestar contas, itens ou moedas por dinheiro real.",
+  "link": "#g-14",
+  "tipo": "ban",
+  "tempo": "30d",
+  "reincidencia": "perm"
+ },
+ "G-15": {
+  "texto": "Nomes, avatares e skins ofensivos devem ser trocados.",
+  "link": "#g-15",
+  "tipo": "warn",
+  "tempo": "-",
+  "reincidencia": "-"
+ },
+ "G-16": {
+  "texto": "Você responde por tudo o que for feito na sua conta. Não compartilhe senha.",
+  "link": "#g-16"
+ },
+ "G-17": {
+  "texto": "Idade mínima: 13 anos, conforme o Discord. Menores de 18 anos devem ter o acompanhamento de um responsável.",
+  "link": "#g-17"
+ },
+ "A-01": {
+  "texto": "Toda advertência registra regra, motivo, data, responsável e prova.",
+  "link": "#a-01"
+ },
+ "A-02": {
+  "texto": "Cada advertência vale por 90 dias.",
+  "link": "#a-02"
+ },
+ "A-03": {
+  "texto": "O acúmulo gera punição automática:",
+  "link": "#a-03"
+ },
+ "A-04": {
+  "texto": "Infrações graves não precisam de advertência prévia.",
+  "link": "#a-04"
+ },
+ "S-01": {
+  "texto": "Usar outra conta para falar durante o silenciamento transforma a punição em banimento.",
+  "link": "#s-01"
+ },
+ "S-02": {
+  "texto": "Tickets continuam liberados para recurso e suporte.",
+  "link": "#s-02"
+ },
+ "B-01": {
+  "texto": "Discriminação grave, ameaça real ou doxxing.",
+  "link": "#b-01",
+  "tipo": "ban",
+  "tempo": "perm",
+  "reincidencia": "perm"
+ },
+ "B-02": {
+  "texto": "Sexualização de menores.",
+  "link": "#b-02",
+  "tipo": "ban",
+  "tempo": "perm",
+  "reincidencia": "perm"
+ },
+ "B-03": {
+  "texto": "Ataques à infraestrutura, roubo de contas ou distribuição de arquivos maliciosos.",
+  "link": "#b-03",
+  "tipo": "ban",
+  "tempo": "perm",
+  "reincidencia": "perm"
+ },
+ "B-04": {
+  "texto": "Burlar um banimento com outra conta.",
+  "link": "#b-04",
+  "tipo": "ban",
+  "tempo": "perm",
+  "reincidencia": "perm"
+ },
+ "B-05": {
+  "texto": "Fraude comprovada na loja.",
+  "link": "#b-05",
+  "tipo": "ban",
+  "tempo": "perm",
+  "reincidencia": "perm"
+ },
+ "B-06": {
+  "texto": "A equipe pode reduzir ou aumentar o prazo conforme gravidade, prova e histórico, sempre registrando o motivo.",
+  "link": "#b-06"
+ },
+ "B-07": {
+  "texto": "Banimento não apaga o direito de pedir recurso nem os direitos previstos em lei sobre compras.",
+  "link": "#b-07"
+ },
+ "BL-01": {
+  "texto": "Aplicada a infrações extremas: B-02, ataques graves, golpes repetidos ou evasões sucessivas.",
+  "link": "#bl-01"
+ },
+ "BL-02": {
+  "texto": "Decisão de pelo menos dois membros da administração, com provas guardadas.",
+  "link": "#bl-02"
+ },
+ "BL-03": {
+  "texto": "Pode alcançar contas alternativas comprovadamente ligadas à mesma pessoa.",
+  "link": "#bl-03"
+ },
+ "BL-04": {
+  "texto": "Revisão somente após 12 meses, exceto casos de sexualização de menores, sem revisão.",
+  "link": "#bl-04"
+ },
+ "R-01": {
+  "texto": "Prazo de 30 dias após a punição, por ticket, uma vez por punição, salvo prova nova.",
+  "link": "#r-01"
+ },
+ "R-02": {
+  "texto": "Informe seu nome, a punição, por que discorda e as provas.",
+  "link": "#r-02"
+ },
+ "R-03": {
+  "texto": "Sempre que possível, quem puniu não julga o recurso.",
+  "link": "#r-03"
+ },
+ "R-04": {
+  "texto": "Resposta em até 7 dias úteis: punição mantida, reduzida ou anulada.",
+  "link": "#r-04"
+ },
+ "R-05": {
+  "texto": "Jogadores banidos do Discord usam o canal de contato informado pela administração.",
+  "link": "#r-05"
+ },
+ "T-01": {
+  "texto": "Escolha a categoria correta e abra um ticket por assunto.",
+  "link": "#t-01"
+ },
+ "T-02": {
+  "texto": "Explique tudo na primeira mensagem, com nome no jogo e provas.",
+  "link": "#t-02"
+ },
+ "T-03": {
+  "texto": "Não marque a equipe repetidamente nem abra o mesmo ticket várias vezes.",
+  "link": "#t-03"
+ },
+ "T-04": {
+  "texto": "Primeira resposta esperada em até 48 horas.",
+  "link": "#t-04"
+ },
+ "T-05": {
+  "texto": "Sem retorno do autor por 48 horas, o ticket pode ser fechado.",
+  "link": "#t-05"
+ },
+ "T-06": {
+  "texto": "Respeito é obrigatório. Ticket falso, de brincadeira ou com prova adulterada gera punição.",
+  "link": "#t-06"
+ },
+ "T-07": {
+  "texto": "O conteúdo pode ser salvo (transcript) para segurança e recursos. O canal pode ser apagado após o fechamento.",
+  "link": "#t-07"
+ },
+ "T-08": {
+  "texto": "Nunca envie senha, número completo de cartão ou documento sem pedido justificado.",
+  "link": "#t-08"
+ },
+ "C-01": {
+  "texto": "Compre somente pelos canais oficiais. Confira o produto, o preço, o prazo e a duração antes de pagar.",
+  "link": "#c-01"
+ },
+ "C-02": {
+  "texto": "Menores de 18 anos só compram com autorização e acompanhamento do responsável.",
+  "link": "#c-02"
+ },
+ "C-03": {
+  "texto": "A entrega é feita após a confirmação do pagamento, em regra em até 48 horas. Se falhar, abra um ticket com o comprovante.",
+  "link": "#c-03"
+ },
+ "C-04": {
+  "texto": "Produtos são benefícios digitais de uso na rede, pessoais e sem revenda.",
+  "link": "#c-04"
+ },
+ "C-05": {
+  "texto": "A Rede Ether não vende caixas de recompensa, sorteios pagos ou itens aleatórios (ECA Digital, Lei 15.211/2025).",
+  "link": "#c-05"
+ },
+ "C-06": {
+  "texto": "A loja deve seguir as Diretrizes de Uso do Minecraft. Comprar não dá imunidade às regras.",
+  "link": "#c-06"
+ },
+ "C-07": {
+  "texto": "VIPs temporários começam na entrega. Punição por infração não gera extensão automática do prazo.",
+  "link": "#c-07"
+ },
+ "C-08": {
+  "texto": "Doações e apoios, se houver, são identificados como tal antes do pagamento.",
+  "link": "#c-08"
+ },
+ "CR-01": {
+  "texto": "Em compras pela internet, você pode desistir em até 7 dias, conforme o art. 49 do Código de Defesa do Consumidor, com devolução do valor pago. Os benefícios são removidos.",
+  "link": "#cr-01"
+ },
+ "CR-02": {
+  "texto": "Cobrança duplicada, produto não entregue ou diferente do anunciado: abra um ticket com comprovante, data e nome no jogo. Análise em até 7 dias úteis.",
+  "link": "#cr-02"
+ },
+ "CR-03": {
+  "texto": "A solução pode ser entrega, troca ou reembolso, respeitando a escolha garantida pela lei.",
+  "link": "#cr-03"
+ },
+ "CR-04": {
+  "texto": "Fale primeiro pelo ticket. Isso não impede você de procurar o banco, o Procon ou a Justiça.",
+  "link": "#cr-04"
+ },
+ "CR-05": {
+  "texto": "Durante uma contestação, os benefícios da compra contestada podem ser suspensos.",
+  "link": "#cr-05"
+ },
+ "CR-06": {
+  "texto": "Chargeback comprovadamente fraudulento (receber, usar e negar uma compra feita) gera banimento e pode ser levado às autoridades. Contestação legítima não é punida.",
+  "link": "#cr-06"
+ },
+ "E-01": {
+  "texto": "Agir com imparcialidade e não julgar casos próprios ou de amigos.",
+  "link": "#e-01"
+ },
+ "E-02": {
+  "texto": "Não usar poderes para benefício pessoal.",
+  "link": "#e-02"
+ },
+ "E-03": {
+  "texto": "Registrar toda punição com prova.",
+  "link": "#e-03"
+ },
+ "E-04": {
+  "texto": "Guardar sigilo sobre tickets e dados.",
+  "link": "#e-04"
+ },
+ "E-05": {
+  "texto": "Abuso de cargo leva a remoção e, se for o caso, banimento.",
+  "link": "#e-05"
+ }
+}
